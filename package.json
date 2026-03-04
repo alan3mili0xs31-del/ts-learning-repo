@@ -12,11 +12,11 @@
   },
   "license": "MIT",
   "author": "alan olaya toscano <alan3mili0xs31@gmail.com>",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "run": "node --watch ./dist/05-null-undefined.js",
+    "run": "node --watch ./dist/userRegister/index.js",
     "comp": "npx tsc --watch"
   },
   "devDependencies": {
